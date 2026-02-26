@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<link rel="stylesheet" href="css/reset.css" />
+		<link rel="stylesheet" href="css/styles.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			rel="stylesheet"
+			href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+		/>
+	</head>
+	<body>
+		<header class="header">
+			<div class="header__inner">
+				<div class="header__logo">
+					<a href="#">
+						<img
+							src="./images/logo.png"
+							alt="Логотип"
+							class="header__logo-image"
+						/>
+					</a>
+				</div>
+
+				<!-- Меню -->
+				<div class="header__menu-wrapper">
+					<nav class="header__menu">
+						<ul class="header__menu-list">
+							<li class="header__menu-item">
+								<a href="#" class="header__menu-link">My Account</a>
+							</li>
+							<li class="header__menu-item">
+								<span class="header__menu-separator">|</span
+								><a href="#" class="header__menu-link">Wishlist</a>
+							</li>
+							<li class="header__menu-item">
+								<span class="header__menu-separator">|</span
+								><a href="#" class="header__menu-link">My Cart</a>
+							</li>
+							<li class="header__menu-item">
+								<span class="header__menu-separator">|</span
+								><a href="#" class="header__menu-link">Checkout</a>
+							</li>
+							<li class="header__menu-item">
+								<span class="header__menu-separator">|</span
+								><a href="#" class="header__menu-link">Login</a>
+							</li>
+						</ul>
+					</nav>
+
+					<!-- Основной контент -->
+					<div class="header__content">
+						<div class="header__search">
+							<form class="header__search-form">
+								<input
+									type="text"
+									class="header__search-input"
+									placeholder="Search here..."
+								/>
+								<button type="submit" class="header__search-button">
+									<img src="images/searh.png" alt="" />
+								</button>
+							</form>
+						</div>
+
+						<div class="header__cart">
+							<div class="header__cart-icon">
+								<span class="header__cart-circle">
+									<img
+										src="./images/cart.png"
+										alt="Корзина"
+										class="header__cart-image"
+									/>
+								</span>
+							</div>
+							<div class="header__cart-total">
+								<span class="header__cart-label">Total</span>
+								<span class="header__cart-price">$600.00</span>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="header__wrapper">
+				<!-- Затемнение -->
+				<div class="overlay"></div>
+				<!-- Красная линия с меню -->
+				<!-- Боковая панель -->
+				<div class="sidebar">
+					<div class="sidebar__header">
+						<button class="sidebar__close">&times;</button>
+					</div>
+					<ul class="sidebar__list">
+						<li class="sidebar__item">
+							<a href="#" class="sidebar__link">Clothing</a>
+						</li>
+						<li class="sidebar__item">
+							<a href="#" class="sidebar__link">Electronics</a>
+						</li>
+						<li class="sidebar__item">
+							<a href="#" class="sidebar__link">Health & Beauty</a>
+						</li>
+						<li class="sidebar__item">
+							<a href="#" class="sidebar__link">Watches</a>
+						</li>
+						<li class="sidebar__item">
+							<a href="#" class="sidebar__link">Jewellery</a>
+						</li>
+						<li class="sidebar__item">
+							<a href="#" class="sidebar__link">Shoes</a>
+						</li>
+					</ul>
+				</div>
+
+				<!-- Красная линия с меню -->
+				<div class="menu-bar">
+					<div class="menu-bar__inner">
+						<!-- Иконка гамбургера -->
+						<div class="menu-bar__hamburger">
+							<button class="menu-bar__hamburger-button">
+								<img src="images/gamburger.png" alt="" />
+							</button>
+						</div>
+
+						<!-- Меню -->
+						<ul class="menu-bar__list">
+							<li class="menu-bar__item">
+								<a href="#" class="menu-bar__link">Clothing</a>
+							</li>
+							<li class="menu-bar__item menu-bar__item--hot">
+								<a href="#" class="menu-bar__link">Electronics</a>
+							</li>
+							<li class="menu-bar__item">
+								<a href="#" class="menu-bar__link">Health & Beauty</a>
+							</li>
+							<li class="menu-bar__item">
+								<a href="#" class="menu-bar__link">Watches</a>
+							</li>
+							<li class="menu-bar__item">
+								<a href="#" class="menu-bar__link">Jewellery</a>
+							</li>
+							<li class="menu-bar__item">
+								<a href="#" class="menu-bar__link">Shoes</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</header>
+
+		<!-- Баннер -->
+		<div class="banner">
+			<div class="banner__inner">
+				<img src="./images/banner.png" alt="Баннер" class="banner__image" />
+				<div class="banner__content">
+					<div class="banner__text">
+						<span class="banner__save">save 50% for</span>
+						<span class="banner__title">FIRST PURCHASE</span>
+					</div>
+					<button class="banner__button">Shop Now</button>
+				</div>
+			</div>
+		</div>
+
+		<!-- Блок с тремя элементами -->
+		<div class="features">
+			<div class="features__inner">
+				<div class="features__item">
+					<h3 class="features__title">Money Back</h3>
+					<p class="features__description">30 Days Money Back Guarantee</p>
+				</div>
+				<div class="features__item">
+					<h3 class="features__title">Free Shipping</h3>
+					<p class="features__description">Shipping on orders over $99</p>
+				</div>
+				<div class="features__item">
+					<h3 class="features__title">Special Sale</h3>
+					<p class="features__description">Extra $5 off on all items</p>
+				</div>
+			</div>
+		</div>
+
+		<section class="products">
+			<div class="products__container">
+				<div class="products__header">
+					<h2 class="products__title">New Products</h2>
+					<div class="products__controls">
+						<div class="products__filters">
+							<a href="#" class="products__filter-link">All</a>
+							<a href="#" class="products__filter-link">Samsung</a>
+							<a href="#" class="products__filter-link">Nokia</a>
+						</div>
+						<div class="products__nav">
+							<button class="button-prev button-slid">
+								<img src="images/left.png" alt="" />
+							</button>
+							<button class="button-next button-slid">
+								<img src="images/right.png" alt="" />
+							</button>
+						</div>
+					</div>
+				</div>
+				<hr class="products__divider" />
+				<div class="products__slider swiper">
+					<div class="swiper-wrapper">
+						<div class="swiper-slide">
+							<div class="product">
+								<div class="product__image-wrapper">
+									<img
+										src="images/Product.png"
+										alt="Product"
+										class="product__image"
+									/>
+								</div>
+								<h3 class="product__title">Lorem ipsum dolor</h3>
+								<div class="product__prices">
+									<span class="product__price product__price--old"
+										>$100.00</span
+									>
+									<span class="product__price">$90.00</span>
+								</div>
+								<div class="product-card__rating">
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star">★</span>
+									<span class="product-card__star">★</span>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="product">
+								<div class="product__image-wrapper">
+									<img
+										src="images/Product.png"
+										alt="Product 2"
+										class="product__image"
+									/>
+								</div>
+								<h3 class="product__title">Lorem ipsum dolor</h3>
+								<div class="product__prices">
+									<span class="product__price product__price--old"
+										>$100.00</span
+									>
+									<span class="product__price">$90.00</span>
+								</div>
+								<div class="product-card__rating">
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star">★</span>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="product">
+								<div class="product__image-wrapper">
+									<img
+										src="images/Product.png"
+										alt="Product 3"
+										class="product__image"
+									/>
+								</div>
+								<h3 class="product__title">Lorem ipsum dolor</h3>
+								<div class="product__prices">
+									<span class="product__price product__price--old"
+										>$100.00</span
+									>
+									<span class="product__price">$90.00</span>
+								</div>
+								<div class="product-card__rating">
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="product">
+								<div class="product__image-wrapper">
+									<img
+										src="images/Product-2.png"
+										alt="Product 4"
+										class="product__image"
+									/>
+								</div>
+								<h3 class="product__title">Lorem ipsum dolor</h3>
+								<div class="product__prices">
+									<span class="product__price product__price--old"
+										>$100.00</span
+									>
+									<span class="product__price">$90.00</span>
+								</div>
+								<div class="product-card__rating">
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="product">
+								<div class="product__image-wrapper">
+									<img
+										src="images/Product-2.png"
+										alt="Product 4"
+										class="product__image"
+									/>
+								</div>
+								<h3 class="product__title">Lorem ipsum dolor</h3>
+								<div class="product__prices">
+									<span class="product__price product__price--old"
+										>$100.00</span
+									>
+									<span class="product__price">$90.00</span>
+								</div>
+								<div class="product-card__rating">
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="products products--second">
+			<div class="products__container">
+				<div class="products__header">
+					<h2 class="products__title regular">Products</h2>
+					<div class="products__controls">
+						<div class="products__filters">
+							<a href="#" class="products__filter-link">All</a>
+							<a href="#" class="products__filter-link">Samsung</a>
+							<a href="#" class="products__filter-link">Nokia</a>
+						</div>
+						<div class="products__nav">
+							<button class="button-prev-second button-slid">
+								<img src="images/left.png" alt="Previous" />
+							</button>
+							<button class="button-next-second button-slid">
+								<img src="images/right.png" alt="Next" />
+							</button>
+						</div>
+					</div>
+				</div>
+				<hr class="products__divider" />
+				<div class="products__slider products__slider--second swiper">
+					<div class="swiper-wrapper">
+						<div class="swiper-slide">
+							<div class="product">
+								<div class="product__image-wrapper">
+									<img
+										src="images/Product-3.png"
+										alt="Product"
+										class="product__image"
+									/>
+								</div>
+								<h3 class="product__title">Lorem ipsum dolor</h3>
+								<div class="product__prices">
+									<span class="product__price product__price--old"
+										>$100.00</span
+									>
+									<span class="product__price">$90.00</span>
+								</div>
+								<div class="product-card__rating">
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star">★</span>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="product">
+								<div class="product__image-wrapper">
+									<img
+										src="images/Product-4.png"
+										alt="Product"
+										class="product__image"
+									/>
+								</div>
+								<h3 class="product__title">Lorem ipsum dolor</h3>
+								<div class="product__prices">
+									<span class="product__price product__price--old"
+										>$100.00</span
+									>
+									<span class="product__price">$90.00</span>
+								</div>
+								<div class="product-card__rating">
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star">★</span>
+									<span class="product-card__star">★</span>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="product">
+								<div class="product__image-wrapper">
+									<img
+										src="images/Product-5.png"
+										alt="Product"
+										class="product__image"
+									/>
+								</div>
+								<h3 class="product__title">Lorem ipsum dolor</h3>
+								<div class="product__prices">
+									<span class="product__price product__price--old"
+										>$100.00</span
+									>
+									<span class="product__price">$90.00</span>
+								</div>
+								<div class="product-card__rating">
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star">★</span>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="product">
+								<div class="product__image-wrapper">
+									<img
+										src="images/Product-6.png"
+										alt="Product"
+										class="product__image"
+									/>
+								</div>
+								<h3 class="product__title">Lorem ipsum dolor</h3>
+								<div class="product__prices">
+									<span class="product__price product__price--old"
+										>$100.00</span
+									>
+									<span class="product__price">$90.00</span>
+								</div>
+								<div class="product-card__rating">
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+								</div>
+							</div>
+						</div>
+						<div class="swiper-slide">
+							<div class="product">
+								<div class="product__image-wrapper">
+									<img
+										src="images/Product-3.png"
+										alt="Product"
+										class="product__image"
+									/>
+								</div>
+								<h3 class="product__title">Lorem ipsum dolor</h3>
+								<div class="product__prices">
+									<span class="product__price product__price--old"
+										>$100.00</span
+									>
+									<span class="product__price">$90.00</span>
+								</div>
+								<div class="product-card__rating">
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+									<span class="product-card__star product-card__star--active"
+										>★</span
+									>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<footer class="footer">
+			<div class="footer__top">
+				<div class="footer__container">
+					<div class="footer__block footer__block--logo">
+						<div class="footer__logo">
+							<img src="images/logo.png" alt="Logo" class="footer__logo-img" />
+						</div>
+						<p class="footer__text">
+							This is Photoshop's version of Lorem Ipsum. Proin gravida nibh
+							velit it’s a cold world out there.
+						</p>
+						<ul class="footer__contacts">
+							<li class="footer__contact-item">
+								<span class="footer__contact-icon">
+									<img src="images/map.png" alt="" />
+								</span>
+								<span class="footer__contact-text"
+									>0123 Main Road, Your City, NY 123456</span
+								>
+							</li>
+							<li class="footer__contact-item">
+								<span class="footer__contact-icon">
+									<img src="images/phone.png" alt="" />
+								</span>
+								<span class="footer__contact-text">(000) 2345 - 6789</span>
+							</li>
+							<li class="footer__contact-item">
+								<span class="footer__contact-icon">
+									<img src="images/mail.png" alt="" />
+								</span>
+								<span class="footer__contact-text">info@psd.in.ua</span>
+							</li>
+						</ul>
+					</div>
+					<div class="footer__block footer__block--info">
+						<h3 class="footer__block-title">Information</h3>
+						<ul class="footer__links">
+							<li class="footer__link-item">
+								<a href="#" class="footer__link">Our Story</a>
+							</li>
+							<li class="footer__link-item">
+								<a href="#" class="footer__link">Privacy & Policy</a>
+							</li>
+							<li class="footer__link-item">
+								<a href="#" class="footer__link">Terms & Conditions</a>
+							</li>
+							<li class="footer__link-item">
+								<a href="#" class="footer__link">Shipping & Delivery</a>
+							</li>
+							<li class="footer__link-item">
+								<a href="#" class="footer__link">Careers</a>
+							</li>
+							<li class="footer__link-item">
+								<a href="#" class="footer__link">FAQs</a>
+							</li>
+						</ul>
+					</div>
+					<div class="footer__block footer__block--social">
+						<h3 class="footer__block-title">Our Social</h3>
+						<div class="footer__socials">
+							<ul class="footer__social-column">
+								<li class="footer__social-item">
+									<span class="footer__social-icon">
+										<img src="images/google.png" alt="" />
+									</span>
+									<a href="#" class="footer__social-link">Google+</a>
+								</li>
+								<li class="footer__social-item">
+									<span class="footer__social-icon">
+										<img src="images/printerest.png" alt="" />
+									</span>
+									<a href="#" class="footer__social-link">Pinterest</a>
+								</li>
+								<li class="footer__social-item">
+									<span class="footer__social-icon">
+										<img src="images/vimeo.png" alt="" />
+									</span>
+									<a href="#" class="footer__social-link">Vimeo</a>
+								</li>
+								<li class="footer__social-item">
+									<span class="footer__social-icon">
+										<img src="images/insta.png" alt="" />
+									</span>
+									<a href="#" class="footer__social-link">Instagram</a>
+								</li>
+							</ul>
+							<ul class="footer__social-column">
+								<li class="footer__social-item">
+									<span class="footer__social-icon">
+										<img src="images/fasebook.png" alt="" />
+									</span>
+									<a href="#" class="footer__social-link">Facebook</a>
+								</li>
+								<li class="footer__social-item">
+									<span class="footer__social-icon">
+										<img src="images/twiter.png" alt="" />
+									</span>
+									<a href="#" class="footer__social-link">Twitter</a>
+								</li>
+								<li class="footer__social-item">
+									<span class="footer__social-icon">
+										<img src="images/rss.png" alt="" />
+									</span>
+									<a href="#" class="footer__social-link">RSS</a>
+								</li>
+								<li class="footer__social-item">
+									<span class="footer__social-icon">
+										<img src="images/yutybe.png" alt="" />
+									</span>
+									<a href="#" class="footer__social-link">YouTube</a>
+								</li>
+							</ul>
+						</div>
+					</div>
+					<div class="footer__block footer__block--hours">
+						<h3 class="footer__block-title">Opening Time</h3>
+						<ul class="footer__hours">
+							<li class="footer__hour-item">
+								<span class="footer__hour-icon">
+									<img src="images/time.png" alt="" />
+								</span>
+								<span class="footer__hour-text"
+									>Monday - Friday: 08:30 am - 09:30 pm</span
+								>
+							</li>
+							<li class="footer__hour-item">
+								<span class="footer__hour-icon">
+									<img src="images/time.png" alt="" />
+								</span>
+								<span class="footer__hour-text"
+									>Sat - Sun: 09:00 am - 10:00 pm</span
+								>
+							</li>
+						</ul>
+						<h4 class="footer__payment-title">Payment Option</h4>
+						<div class="footer__payments">
+							<div class="footer__payment-row">
+								<img
+									src="images/mastercard_01.png"
+									alt="Payment 1"
+									class="footer__payment-img"
+								/>
+								<img
+									src="images/discover_02.png"
+									alt="Payment 2"
+									class="footer__payment-img"
+								/>
+								<img
+									src="images/america_02.png"
+									alt="Payment 3"
+									class="footer__payment-img"
+								/>
+								<img
+									src="images/visa_02.png"
+									alt="Payment 4"
+									class="footer__payment-img"
+								/>
+							</div>
+							<div class="footer__payment-row">
+								<img
+									src="images/snipe_01.png"
+									alt="Payment 5"
+									class="footer__payment-img"
+								/>
+								<img
+									src="images/sfer_02.png"
+									alt="Payment 6"
+									class="footer__payment-img"
+								/>
+								<img
+									src="images/jbl_02.png"
+									alt="Payment 7"
+									class="footer__payment-img"
+								/>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="footer__bottom">
+				<div class="footer__container">
+					<div class="footer-inner">
+						<nav class="footer__menu">
+							<ul class="footer__menu-list">
+								<li class="footer__menu-item">
+									<a href="#" class="footer__menu-link">Sitemap</a>
+								</li>
+								<li class="footer__menu-item">
+									<a href="#" class="footer__menu-link">Searchs</a>
+								</li>
+								<li class="footer__menu-item">
+									<a href="#" class="footer__menu-link">Searchs</a>
+								</li>
+								<li class="footer__menu-item">
+									<a href="#" class="footer__menu-link">Advance</a>
+								</li>
+								<li class="footer__menu-item">
+									<a href="#" class="footer__menu-link">Searchs</a>
+								</li>
+								<li class="footer__menu-item">
+									<a href="#" class="footer__menu-link">Contact Us</a>
+								</li>
+							</ul>
+						</nav>
+						<p class="footer__copyright">
+							© 2019 PSD.IN.UA | All Rights Reserved.
+						</p>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+		<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+		<script src="js/main.js"></script>
+	</body>
+</html>
